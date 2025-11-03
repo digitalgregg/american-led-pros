@@ -98,7 +98,7 @@
   }
 
   .text-color-secondary {
-    color: var(--text-color--text-secondary);
+    color: #515151;
   }
 
   .padding-global {
@@ -133,15 +133,14 @@
     line-height: 1.16;
   }
 
-   .img {
+  .img {
     object-fit: cover;
     width: 100%;
     height: 100%;
     position: absolute;
     inset: 0%;
-    transition: all .5s 
-ease;
-}
+    transition: all 0.5s ease;
+  }
 
   .img-wrapper {
     border-radius: inherit;
@@ -151,7 +150,7 @@ ease;
   }
 
   .section_metrics {
-    background-color: #fff;
+    background-color: #01075D;
     border-radius: 1.5rem;
     overflow: clip;
   }
@@ -185,7 +184,7 @@ ease;
   .metrics_card {
     grid-column-gap: 1.5rem;
     grid-row-gap: 1.5rem;
-    background-color: #ebefeb;
+    background-color: #FFFFFF;
     border-radius: 1.5rem;
     justify-content: flex-start;
     align-items: center;
@@ -201,8 +200,12 @@ ease;
     display: flex;
 
     .text-5xl {
-      color: #26667e;
+      color: #111111;
       // letter-spacing: 0.02em;
+    }
+
+    .text-base {
+      color: #111111;
     }
   }
 
