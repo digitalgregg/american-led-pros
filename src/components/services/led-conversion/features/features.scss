@@ -164,8 +164,8 @@
   }
 
   .section_features {
-    background-color: #26667E;
-    color: var(--brand--white);
+    background-color: #FFFFFF;
+    color: #111111;
     border-radius: 1.5rem;
     overflow: clip;
   }
@@ -175,7 +175,7 @@
   }
 
   .features_description {
-    color: var(--brand--soft-white);
+    color: #3B3B3B;
     max-width: 50.6rem;
   }
 
@@ -191,7 +191,8 @@
   .features_card {
     grid-column-gap: 5rem;
     grid-row-gap: 5rem;
-    background-color: #518598;
+    background-color: #01075D;
+    color: #FFFFFF;
     border-radius: 1.5rem;
     flex-flow: column;
     justify-content: flex-start;
@@ -220,7 +221,7 @@
 
   .features_icon-wrapper {
     background-color: var(--brand--white);
-    color: #67C090;
+    color: #EA3323;
     border-radius: 0.875rem;
     justify-content: center;
     align-items: center;
@@ -230,7 +231,7 @@
   }
 
   .features_description-label {
-    color: var(--brand--opaque-white);
+    color: #FFFFFF99;
   }
 
   @media screen and (max-width: 991px) {
